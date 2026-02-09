@@ -3,8 +3,8 @@ trigger: none
 pr: none
 
 variables:
-  AWS_SERVICE_CONNECTION: 'bahi-aws-v2'
-  AWS_REGION: 'us-east-1'
+  AWS_SERVICE_CONNECTION: '3body-pipline'
+  AWS_REGION: 'ap-southeast-2'
   # OPTIMIZATION: We assume CLUSTER_NAME is provided as a pipeline variable
   CLUSTER_NAME: 'eks-platform-nonprod-v2-cluster'
 
@@ -13,7 +13,7 @@ variables:
 #   vmImage: ubuntu-latest
 
 pool:
- name: queue-bebo_mohammed
+ name: my
 
 jobs:
 - job: ArgoSync

@@ -1,2 +1,21 @@
 awscliv2.zip
 awscliv2.zip
+# binaries / zips
+*.zip
+*.tar.gz
+*.tgz
+
+# terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# kube/helm caches
+*.log
+
+
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+vault-init.json
